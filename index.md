@@ -22,10 +22,10 @@ This page collects the data structures and algorithms I implemented in **C++** i
 | 3 | Complexity Analysis | Measured O(n), O(n²), O(log n) algorithms | |
 | 4 | Array List | A dynamic array list: insert, remove, search |  |
 | 5 | Linked List | Singly linked list: inserts, delete, deep copy | |
-| 6 | Array-Based Linked List & Recursion | A linked list inside an array; recursive functions | [view](https://github.com/Muhamad-Albatarni/Muhamad-Albatarni.github.io/tree/main/labs/lab06-array-linked-list-recursion) |
-| 7 | Stacks & Queues | Array and linked stacks, circular and linked queues, bracket checker | [view](https://github.com/Muhamad-Albatarni/Muhamad-Albatarni.github.io/tree/main/labs/lab07-stacks-queues) |
-| 8 | Searching & Hashing | Sequential, binary, interpolation search; hash tables | [view](https://github.com/Muhamad-Albatarni/Muhamad-Albatarni.github.io/tree/main/labs/lab08-searching-hashing) |
-| 9 | Sorting | Selection, insertion, merge and quick sort | [view](https://github.com/Muhamad-Albatarni/Muhamad-Albatarni.github.io/tree/main/labs/lab09-sorting) |
+| 6 | Array-Based Linked List & Recursion | A linked list inside an array; recursive functions | [view](https://github.com/Muhamad-Albatarni/Muhamad-Albatarni.github.io/tree/main/lab06-array-linked-list-recursion) |
+| 7 | Stacks & Queues | Array and linked stacks, circular and linked queues, bracket checker | [view](https://github.com/Muhamad-Albatarni/Muhamad-Albatarni.github.io/tree/main/lab07-stacks-queues) |
+| 8 | Searching & Hashing | Sequential, binary, interpolation search; hash tables | [view](https://github.com/Muhamad-Albatarni/Muhamad-Albatarni.github.io/tree/main/lab08-searching-hashing) |
+| 9 | Sorting | Selection, insertion, merge and quick sort | [view](https://github.com/Muhamad-Albatarni/Muhamad-Albatarni.github.io/tree/main/lab09-sorting) |
 
 
 
